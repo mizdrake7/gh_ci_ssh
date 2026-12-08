@@ -76,8 +76,10 @@ jobs:
 
       - name: Configure git
         run: |
-          git config --global user.name "Subham Nayak"
-          git config --global user.email "fstab.subhu@gmail.com"
+          git config --global user.name "MAdMiZ"
+          git config --global user.email "mizdrake7@gmail.com"
+          git config --global credential.helper store
+          alias gc="git cherry-pick" ; alias gca="git cherry-pick --abort" ; alias gcs="git cherry-pick --skip" ; alias gf="git fetch" ; alias gr="git revert" ; alias grh="git reset --hard HEAD~1" ; alias grs="git reset --soft HEAD~1"
 
       # Add your build/setup steps here
       - name: Test
