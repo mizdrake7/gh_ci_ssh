@@ -81,6 +81,10 @@ jobs:
           git config --global credential.helper store
           alias gc="git cherry-pick" ; alias gca="git cherry-pick --abort" ; alias gcs="git cherry-pick --skip" ; alias gf="git fetch" ; alias gr="git revert" ; alias grh="git reset --hard HEAD~1" ; alias grs="git reset --soft HEAD~1"
 
+      - name: Configure Google Antigravity
+        run: |
+          curl -fsSL https://antigravity.google/cli/install.sh | bash
+
       # Add your build/setup steps here
       - name: Test
         run: |
