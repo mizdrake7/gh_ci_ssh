@@ -74,6 +74,13 @@ jobs:
           sudo ln -sf /usr/lib/x86_64-linux-gnu/libxml2.so.16 /usr/lib/x86_64-linux-gnu/libxml2.so.2
           sudo ldconfig
 
+      - name: Setup fish shell
+        run: |
+          sudo apt install -y fish
+          sudo chsh -s "$(which fish)" "$USER"
+          mkdir -p ~/.config/fish
+          curl -fsSL https://raw.githubusercontent.com/mizdrake7/shell_configs/main/fish/debian.conf -o ~/.config/fish/config.fish
+
       - name: Configure git
         run: |
           git config --global user.name "MAdMiZ"
